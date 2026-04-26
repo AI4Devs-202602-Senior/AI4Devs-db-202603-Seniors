@@ -1,0 +1,1 @@
+../../../.ai/skills/postgres-3nf-normalization.md

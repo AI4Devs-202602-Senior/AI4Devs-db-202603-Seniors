@@ -1,0 +1,1 @@
+../../.ai/agents/prisma-migrator.md

@@ -1,0 +1,1 @@
+../../../.ai/skills/mcp-postgres-setup.md

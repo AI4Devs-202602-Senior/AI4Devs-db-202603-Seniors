@@ -1,0 +1,1 @@
+../../.ai/agents/db-inspector.md

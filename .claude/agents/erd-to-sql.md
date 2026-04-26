@@ -1,0 +1,1 @@
+../../.ai/agents/erd-to-sql.md

@@ -1,0 +1,1 @@
+../../../.ai/skills/mermaid-erd-parsing.md
